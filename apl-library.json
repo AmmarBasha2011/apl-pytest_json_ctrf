@@ -1,0 +1,20 @@
+{
+  "name": "pytest_json_ctrf",
+  "package": "pytest-json-ctrf",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_json_ctrf — مكتبة ctrf للغة APL للغة APL",
+  "description": "مكتبة ctrf للغة APL. كلمات عربية للغة APL تلف حزمة ctrf.",
+  "entry": "pytest_json_ctrf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-json-ctrf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_json_ctrf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_json_ctrf"
+}
